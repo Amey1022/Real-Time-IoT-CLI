@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+scikit-learn
+lightgbm
+joblib
+matplotlib      
+fastapi         
+uvicorn         
+streamlit       
