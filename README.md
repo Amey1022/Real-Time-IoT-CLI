@@ -13,3 +13,14 @@ Created a Real time command line interface which performs real time task allocat
 9. clear-> Clear terminal <br>
 10. help-> Show command list <br>
 11. quit-> Exit dashboard <br>
+### FreeRTOS Tasks
+1. vSensorTask-> Reads DHT11, sends to queue (PRIORITY = 3)<br>
+2. vCLITask-> Parses serial commands from PC (PRIORITY = 3)<br>
+3. vAlertTask-> Checks thresholds, sends alerts (PRIORITY= 2)<br>
+4. vSendTask-> HTTP POST to ThingSpeak (PRIORITY = 1)<br>
+## Tech Stack
+-> Dashboard: Python based Dashboard
+-> Cloud : Thingspeak
+-> Microcontroller : ESP32 using Arduino IDE
+-> Sensor : DHT11 or DHT22
+-> Commands : Using pyserial Library
