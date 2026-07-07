@@ -19,8 +19,9 @@ Created a Real time command line interface which performs real time task allocat
 3. vAlertTask-> Checks thresholds, sends alerts (PRIORITY= 2)<br>
 4. vSendTask-> HTTP POST to ThingSpeak (PRIORITY = 1)<br>
 ## Tech Stack
--> Dashboard: Python based Dashboard
--> Cloud : Thingspeak
--> Microcontroller : ESP32 using Arduino IDE
--> Sensor : DHT11 or DHT22
--> Commands : Using pyserial Library
+-> Dashboard: Python based Dashboard <br>
+-> Cloud : Thingspeak <br>
+-> Microcontroller : ESP32 using Arduino IDE <br>
+-> Sensor : DHT11 or DHT22 <br>
+-> Commands : Using pyserial Library <br>
+
